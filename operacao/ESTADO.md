@@ -1,14 +1,15 @@
 # ESTADO · Instagram @kairoslicitacao
-Atualizado: 26/11/2026 (Claude, pauta da semana 30/11-04/12). Leia isto antes de qualquer execução. Máximo de 1 tela.
+Atualizado: 30/11/2026 (Claude, relatório semanal 23-29/11). Leia isto antes de qualquer execução. Máximo de 1 tela.
 
 ## Números (Metricool, marca 7289138)
-- Seguidores: 131 (14/11; 15/11 sem dado). 114 em 08/11, 72 em 02/11, 13 em 24/10. Meta 150 até 30/11 (faltam 19).
+- Seguidores: 144 (28/11), parado desde 17/11. 131 em 14/11, 114 em 08/11, 72 em 02/11, 13 em 24/10. Meta 150 até 30/11 NÃO batida (-6). Proposta: 170 até 31/12.
+- Relatório 30/11: 16-22/11 +7, alcance 398, views 466, 3 posts (16-17/11 alcance 172-183 não orgânico, provável B-03 até 17/11). 23-29/11: 0 seguidores, alcance 16, views 35, 1 post (R10). R10 (gravação real, 25,8 s) reteve ~70%, VR 40%; R8 v2 ~37%, V6-A ~30%, V6-B ~26% (VR 32-40%). 0 comentários em 13 posts seguidos.
 - Semana 09-15/11 (relatório 16/11): +17 (vs +42); alcance soma diária 467 (vs 1.967); views 893 (vs 2.966); interações 24 (vs 31); engajadas 24 (vs 49); 5 peças às 10h (vs 4). 09-12/11 sem Boost: +1. 13-14/11: +16 e alcance 406 (provável B-03, sem print).
 - Posts 09-15/11: C3 alcance 23 · R2 22 (25 s, ~28%) · R3 21 (18,5 s, ~42%) · C2 20 · R7b 18 (33 s, ~11%, VR 25%). 0 comentários em 9 posts seguidos.
 - Retenção: R6 16 s ~56% · R9 29,6 s lista ~48% · R3 18,5 s ~42% · 21,5-25 s ~28-30% · R7b 33 s ~11%.
 - Boost: B-01 20 seguidores com R$ 44 (≈ R$ 2,20). B-02 e B-03 sem print (Metricool não lê Boost). Metricool em UTC: subtrair 3 h.
-- Gasto de Boost: outubro R$ 49,40 (fechado). Novembro sem confirmação: B-02 R$ 37,01-49,35 + B-03 ≥ R$ 24,67 (sem print) + B-04 49,35 previsto. Reserva B-RES: não ativar (16/11).
-- Cota do Metricool novembro (conferida 26/11): 13/20, todos publicados (último: R10 em 23/11). Livres: 7. Dezembro zera dia 1º (0/20).
+- Gasto de Boost: outubro R$ 49,40 (fechado). Novembro fechado sem print: B-02 R$ 37,01-49,35 + B-03 R$ 24,67-61,68 (alcance não orgânico 13-17/11) ≈ R$ 61,68-111,03; B-04 e B-RES não executados. Dezembro: R$ 0 de R$ 150.
+- Cota do Metricool: novembro fechou 13/20 (7 perdidas). Dezembro 0/20 a partir de 01/12.
 - V6-A (17/11): alcance 14, 29 views, VR 30%, 5,4 s de 17,8 s (~30%), 1 salvo, 1 envio. R8 v2 (16/11): alcance 14, 25 views, VR 36%, 7 s (~38%).
 
 ## Semana 02-08/11 (fechada)
@@ -28,7 +29,8 @@ Pauta 19/11 feita: ver seção 23-27/11.
 ## Semana 23-27/11 · NÃO APROVADA (A11 sem resposta) · só o R10 (23/11) saiu
 24-26/11 ficaram sem post. B-04 (A12) não executado, sem gasto. Copiloto, V7-C e V7-D remarcados para 30/11-04/12.
 
-## Semana 30/11-04/12 · AGUARDANDO APROVAÇÃO (A13, enviada 26/11) · LEIA-ME `midia/LEIA-ME_semana_30-11a04-12.txt`
+## Semana 30/11-04/12 · AGUARDANDO APROVAÇÃO (A13, enviada 26/11; sem resposta até 30/11 08h55, nada agendado)
+Proposta 30/11: com "aprovado", seg 30 fica sem post; ter 01/12 V7-C · qua 02/12 Copiloto · qui 03/12 V7-D (dez 3/20). B-05 02-04/12 mantido. · LEIA-ME `midia/LEIA-ME_semana_30-11a04-12.txt`
 seg 30/11 Reel Copiloto (nov 14/20) · ter 01/12 V7-C "Esperando a prorrogação?" (dez 1/20) · qua sem post · qui 03/12 V7-D "17:57" (dez 2/20) · sex sem post.
 V7-C (18,0 s, gancho C1) e V7-D (17,4 s, gancho D1) RENDERIZADOS 26/11 (`midia/2026-12-01_reel_v7c_prorrogacao/`, `midia/2026-12-03_reel_v7d_1757/`), com variante Boost 4:5 do V7-C. Modos `xc`, `xcb`, `xd` em `estudio/reels3.html`; trilhas `musica/synth_v7.py`. Outro gancho = re-render no mesmo dia.
 Boost B-05 (A14): V7-C 4:5, 02-04/12, R$ 11/dia × 3 ≈ R$ 37 com impostos, Safari, só se VR ≥ 40% em 24 h.
@@ -46,6 +48,7 @@ Aprovado pelo dono: divulgar o Kairos Copiloto como nova funcionalidade. Prontos
 C2 7 erros (v5) · C3 preço mínimo (v5) · C4 modos de disputa (v5) · Reel R2 preço mínimo (v5) · Reel R9 3 erros (v3 + Boost) · Reel R10 avião (v4) · Reel R8 (v2, aprovado 13h26). Próximo passo: propor datas e agendar.
 
 ## Pendências e bloqueios
+- 30/11 · Dono, hoje: responder A13 (pauta) e A14 (B-05); decidir A15 (aprovação permanente: Claude agenda peças do estoque aprovado se a pauta não for respondida até sexta 12h). Prints B-02/B-03 seguem pendentes (só para fechar novembro). 1 gravação de tela real (EXP-008).
 - 16/11 · Dono, hoje: print do B-03 (gasto, dias, frequência, visitas, seguidores; está ativo? mídia trocada?) e do B-02; print do painel profissional (visitas ao perfil, % não seguidores) 02-08 e 09-15/11. Aprovar B-04 (23-26/11) com regra de criativo em 20/11.
 - Até 20/11: versão Boost 4:5 do R10 (Claude) ou usar V6-A como criativo do B-04.
 - Aprovações pendentes: A5 (reserva), A6 (perfil), A7 (respostas).
