@@ -1,7 +1,8 @@
 # ESTADO · Instagram @kairoslicitacao
-Atualizado: 17/12/2026 (Claude, pauta 21-25/12). Leia isto antes de qualquer execução. Máximo de 1 tela.
+Atualizado: 21/12/2026 (Claude, relatório semanal 14-20/12). Leia isto antes de qualquer execução. Máximo de 1 tela.
 
 ## Números (Metricool, marca 7289138)
+- Relatório 21/12: 14-20/12 = 0 posts, 0 Boost, 0 seguidores (0/0), alcance 0 nos 7 dias, 0 engajadas; 145 desde 07/12. 07-13/12 confirmado (alcance 1, 14 views, +1). A19 sem resposta às 08h54 e nada agendado para 21-31/12: V7-C não sai hoje. Dez 0/20, Boost R$ 0 de R$ 150. Dezembro fecha em ~145 (meta 170 perdida).
 - 17/12 09h: A18 sem resposta; 15-17/12 sem post. Dezembro 0/20 (0 publicados, 0 agendados para 01-31/12). 145 seguidores (estável desde 07/12). Boost dez R$ 0 de R$ 150.
 - Relatório 14/12: 07-13/12 = 0 posts, 0 Boost, +1 seguidor (07/12, sem post; 145), 0 perdidos, alcance 1, views 14, 0 interações. 30/11-06/12 revisado pelo Metricool: alcance 3, views 9, 1 conta engajada. A17 sem resposta: nada agendado para 14-31/12 em 14/12 08h54; V7-C não saiu hoje. Dez 0/20, Boost R$ 0 de R$ 150. Meta 170 em 31/12 inalcançável (precisaria +25 em 13 dias úteis); proposta: 160 até 31/12 só se A18+A14 saírem até 15/12.
 - 10/12: A16 e A14 sem resposta; 08-10/12 sem post. Dezembro 0/20 (0 publicados, 0 agendados em 10/12). Boost dez R$ 0 de R$ 150. Último post R10 23/11.
@@ -33,7 +34,11 @@ Pauta 19/11 feita: ver seção 23-27/11.
 ## Semana 23-27/11 · NÃO APROVADA (A11 sem resposta) · só o R10 (23/11) saiu
 24-26/11 ficaram sem post. B-04 (A12) não executado, sem gasto. Copiloto, V7-C e V7-D remarcados para 30/11-04/12.
 
-## Semana 21-25/12 · AGUARDANDO APROVAÇÃO (A19, 17/12; prazo seg 21/12 09h) · LEIA-ME `midia/LEIA-ME_semana_21a25-12.txt`
+## Semana 22-29/12 · AGUARDANDO APROVAÇÃO (A20, 21/12; prazo ter 22/12 09h)
+Com "aprovado": ter 22 V7-C · qua 23 V7-D · ter 29 Copiloto (re-render com data 29/12 SÓ depois do "aprovado"; não re-renderizar de antemão). 10h, lembretes 10h05. Dez 3/20. B-05 (A14): 23, 28 e 29/12, ≈ R$ 37,01, só se VR ≥ 40% em 23/12 10h. Mesmas legendas do LEIA-ME `midia/LEIA-ME_semana_21a25-12.txt`. Resposta depois de 22/12 09h: V7-C 23, V7-D 28, Copiloto 29; B-05 28, 29, 30/12.
+Estoque aprovado: vazio. 7ª pauta sem resposta (A11, A13, A16, A17, A18, A19).
+
+## (anterior) Semana 21-25/12 · A19 SEM RESPOSTA · nada publicado; peças movidas para 22-29/12 · era AGUARDANDO APROVAÇÃO (A19, 17/12; prazo seg 21/12 09h) · LEIA-ME `midia/LEIA-ME_semana_21a25-12.txt`
 Com "aprovado": seg 21 V7-C · ter 22 Copiloto (`midia/2026-12-22_reel_copiloto/reel_copiloto_2212.mp4`, re-render 17/12 com "terça-feira, 22 de dezembro"; `estudio/reels_cop.html` com essa data) · qua 23 V7-D · 24-25 sem post. 10h, lembretes 10h05. Dez 3/20. B-05 (A14): 22, 23 e 28/12, ≈ R$ 37,01, só se VR ≥ 40% em 22/12 10h. Resposta após 21/12 09h: 22, 23 e 28/12; Copiloto vai para ter 29/12 com re-render.
 Estoque aprovado depois desta semana: vazio. Próxima pauta (28-31/12) precisa de roteiros + quadros 0 novos (regra 12/11) ou repete estas peças se A19 não vier.
 
@@ -66,6 +71,7 @@ Aprovado pelo dono: divulgar o Kairos Copiloto como nova funcionalidade. Prontos
 C2 7 erros (v5) · C3 preço mínimo (v5) · C4 modos de disputa (v5) · Reel R2 preço mínimo (v5) · Reel R9 3 erros (v3 + Boost) · Reel R10 avião (v4) · Reel R8 (v2, aprovado 13h26). Próximo passo: propor datas e agendar.
 
 ## Pendências e bloqueios
+- 21/12 · Dono, até ter 22/12 09h: "aprovado A20" (22 V7-C, 23 V7-D, 29 Copiloto) e, separado, "aprovado B-05" (A14: 23, 28 e 29/12, ≈ R$ 37,01); decidir A15 (com A15, a pauta não respondida sai sozinha). Sem A20, dezembro fecha com 0 posts e 0 Boost.
 - 17/12 · Dono, até seg 21/12 09h: "aprovado" para A19 (21 V7-C, 22 Copiloto, 23 V7-D) e, separado, "aprovado B-05" (A14: 22, 23 e 28/12, ≈ R$ 37,01); decidir A15. 6ª pauta seguida sem resposta (A13, A16, A17, A18): sem A19, dezembro fecha com 0 posts.
 - 14/12 · Dono, até ter 15/12 09h: "aprovado A18" (15 Copiloto, 16 V7-C, 17 V7-D) e, separado, "aprovado A14" (B-05 17, 18, 21/12, ≈ R$ 37,01); decidir A15. 5ª pauta seguida sem resposta (A13, A16, A17): se A18 também não vier, dezembro fecha sem post e sem Boost. Gravação de tela real (EXP-008) e prints B-02/B-03 seguem pendentes.
 - 10/12 · Dono, até sex 11/12 18h: "aprovado" para A17 (14 V7-C, 15 Copiloto, 16 V7-D) e, separado, A14 (B-05 15-17/12, ≈ R$ 37,01); decidir A15. 4ª pauta seguida sem resposta: nada sai sem "aprovado".
