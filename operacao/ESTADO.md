@@ -1,6 +1,14 @@
 # ESTADO · Instagram @kairoslicitacao
 Atualizado: 24/12/2026 (Claude, pauta 28-31/12). Leia isto antes de qualquer execução. Máximo de 1 tela.
 
+## 26/12 · Diagnóstico pedido pelo dono (AGUARDANDO APROVAÇÃO A22)
+- Conferido no Metricool: 0 posts desde 23/11, 0 agendados, 145 seguidores. 29 posts em out-nov (16 Reels + 13 carrosséis). Alcance por post em nov: 16 a 38.
+- As duas maiores médias assistidas entre 16 Reels são gravações reais: 09/10 (25,7 s) e R10 (19,3 s). Mais enviado: Reel 12/10 "não porque vende caro, mas porque estava trabalhando" (5 envios, 22 de alcance).
+- Proposta A22 (`operacao/lote_v8/proposta_3_capas.png`): seg 28/12 V7-C · ter 29/12 notícia LC 238/2026 · ter 05/01 valores oficiais 2027 (só com ato publicado no PNCP) · qui 07/01 "Eu estava trabalhando" · ter 12/01 gravação real (depende do dono) · qui 14/01 Copiloto (re-render). V7-D reserva. Substitui a A21. Nada renderizado nem agendado.
+- LC 238/2026: a partir de 01/01/2027 o item exclusivo ME/EPP sai de R$ 80 mil para o valor do art. 75, I, da Lei 14.133 (R$ 130.984,20 em 2026, com atualização anual). Confirmado em fontes do setor; conferir o texto oficial antes de publicar.
+- Máximo de 5 hashtags por post: ajustar V7-C (7) e V7-D (6) antes de agendar.
+- Parceiros: `operacao/parceiros.csv`. Ninguém foi contatado.
+
 ## Números (Metricool, marca 7289138)
 - 24/12 09h: A20 sem resposta; 22-23/12 sem post. Dezembro 0/20 (0 publicados, 0 agendados em dez/jan). 145 seguidores. Boost dez R$ 0 de R$ 150.
 - Relatório 21/12: 14-20/12 = 0 posts, 0 Boost, 0 seguidores (0/0), alcance 0 nos 7 dias, 0 engajadas; 145 desde 07/12. 07-13/12 confirmado (alcance 1, 14 views, +1). A19 sem resposta às 08h54 e nada agendado para 21-31/12: V7-C não sai hoje. Dez 0/20, Boost R$ 0 de R$ 150. Dezembro fecha em ~145 (meta 170 perdida).
